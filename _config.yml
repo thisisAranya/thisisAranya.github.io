@@ -9,10 +9,10 @@ last_name: Saha
 email: aranya@umd.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Ph.D. student in Electrical & Computer Engineering at the University of Maryland, College Park.
-  Research interests: Distillation, RL for LLMs, LLM Unlearning, and Deep Learning Theory.
+  Research interests: LLM Post-Training and Optimization, AI Agents, Trustworthy LLMs, and LLM/MLLM Safety.
 footer_text: >
   &copy; Copyright 2026 Aranya Saha. Adopted from <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a> theme.
-keywords: Aranya Saha, Distillation, RL for LLMs, LLM Unlearning, Deep Learning Theory, Efficient AI, Trustworthy AI, Large Language Models, UMD, BUET, machine learning, medical AI, cv, resume, portfolio  # add your own keywords or leave empty
+keywords: Aranya Saha, LLM Post-Training, LLM Optimization, AI Agents, Trustworthy LLMs, LLM Safety, MLLM Safety, Efficient AI, Trustworthy AI, Large Language Models, UMD, BUET, machine learning, medical AI, cv, resume, portfolio  # add your own keywords or leave empty
 
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: favicon.png  # the emoji used as the favicon (alternatively, provide image name in /assets/img/)

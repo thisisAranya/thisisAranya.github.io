@@ -10,7 +10,7 @@ profile:
   image_circular: true
   more_info:
 
-news: true
+news: false
 latest_posts: false
 selected_papers: false
 social: false
@@ -24,25 +24,19 @@ Before starting my Ph.D., I worked as a **Machine Learning Engineer** at Advance
   <section>
     <h2>Interests</h2>
     <ul>
-      <li><strong>Distillation:</strong> knowledge transfer, compact and efficient models</li>
-      <li><strong>RL for LLMs:</strong> policy optimization, reasoning, efficient post-training</li>
-      <li><strong>LLM Unlearning:</strong> removing data and knowledge from trained models</li>
-      <li><strong>Deep Learning Theory:</strong> foundations of how and why deep networks learn</li>
+      <li>LLM Post-Training and Optimization</li>
+      <li>AI Agents</li>
+      <li>Trustworthy LLMs</li>
+      <li>LLM/MLLM Safety</li>
     </ul>
   </section>
   <section>
     <h2>Education</h2>
     <ul>
-      <li><strong>University of Maryland, College Park</strong><br>Ph.D. in Electrical & Computer Engineering, Aug 2026 – Present</li>
-      <li><strong>Bangladesh University of Engineering and Technology</strong><br>B.Sc. in Electrical and Electronic Engineering, Feb 2020 – Mar 2025</li>
-      <li><strong>Notre Dame College, Bangladesh</strong><br>Higher Secondary Certificate, Science</li>
+      <li><strong>University of Maryland, College Park</strong><br>Ph.D. in Electrical & Computer Engineering</li>
+      <li><strong>Bangladesh University of Engineering and Technology</strong><br>B.Sc. in Electrical and Electronic Engineering</li>
     </ul>
   </section>
 </div>
 
-## Contact
-
-- **Email:** aranya (at) umd.edu
-- **CV:** [Aranya_Saha_CV.pdf](/assets/pdf/Aranya_Saha_CV.pdf)
-
-For more details, see my [publications]({{ "/publications/" | relative_url }}), [research]({{ "/research/" | relative_url }}), and [experience]({{ "/experience/" | relative_url }}) pages.
+For more details, see my [publications]({{ "/publications/" | relative_url }}) and [experience]({{ "/experience/" | relative_url }}) pages.

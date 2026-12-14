@@ -9,7 +9,6 @@ Live at https://thisisaranya.github.io. Built with Jekyll on the [al-folio](http
 | Content | File |
 |---|---|
 | Homepage (bio, interests, education) | `_pages/about.md` |
-| Research page | `_pages/research.md` |
 | Publications | `_bibliography/papers.bib` |
 | Experience / CV page | `_data/cv.yml` |
 | News items | `_news/` |
